@@ -50,7 +50,19 @@ I'm documenting practical SQL Server administration scenarios, including:
 - Monitoring, diagnostics, and performance tuning
 - High availability, disaster recovery, and automation
 
-Each lab is intended to include its objective, setup, scripts, results, troubleshooting notes, and lessons learned. Project links will be added here as the labs are published.
+Each lab is intended to include its objective, setup, scripts, results, troubleshooting notes, and lessons learned. 
+
+## Featured Projects
+
+### [SQL Server DBA Labs](https://github.com/MatheusCruz23/sql-server-dba-labs)
+
+Hands-on database administration labs focused on
+SQL Server security, access management, monitoring,
+and operational troubleshooting.
+
+**Current laboratories:**
+- [Security & Access Management](https://github.com/MatheusCruz23/sql-server-dba-labs/tree/main/labs/02-security-access) — In Progress
+- [Database Mail Configuration](https://github.com/MatheusCruz23/sql-server-dba-labs/tree/main/labs/07-monitoring-alerts/01-database-mail) — Completed
 
 ## Education
 
