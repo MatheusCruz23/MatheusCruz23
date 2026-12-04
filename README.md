@@ -61,7 +61,9 @@ SQL Server security, access management, monitoring,
 and operational troubleshooting.
 
 **Current laboratories:**
-- [Security & Access Management](https://github.com/MatheusCruz23/sql-server-dba-labs/tree/main/labs/02-security-access) — In Progress
+
+- [Security & Access Management](https://github.com/MatheusCruz23/sql-server-dba-labs/tree/main/labs/02-security-access) — Course Completed · Retest Pending
+- [SQL Server Constraints](https://github.com/MatheusCruz23/sql-server-dba-labs/tree/main/labs/03-database-administration/01-constraints) — Completed
 - [Database Mail Configuration](https://github.com/MatheusCruz23/sql-server-dba-labs/tree/main/labs/07-monitoring-alerts/01-database-mail) — Completed
 
 ## Education
